@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crossword Forge</title>
+<meta name="description" content="Build a symmetrical crossword grid, let the word engine fill it, write the clues and print or solve the result.">
+<meta property="og:title" content="Crossword Forge">
+<meta property="og:description" content="Build a symmetrical crossword grid, let the word engine fill it, write the clues and print or solve the result.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/crossword-forge/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/crossword-forge/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF5A36">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app"><section class="l"><h1>Crossword<br>Forge</h1><div class="grid" id="g" tabindex="0" role="application" aria-label="Crossword grid. Type letters, press space for a black square, arrows to move."></div><input id="kb" class="sr" autocapitalize="characters" autocomplete="off" aria-label="Type letters"><div class="bar"><button id="fill">Fill the grid</button><button id="new">New pattern</button><button class="alt" id="wipe">Clear letters</button><select id="n" aria-label="Grid size"><option value="7">7 × 7</option><option value="9" selected>9 × 9</option><option value="11">11 × 11</option></select></div><div class="bar"><button id="blk" aria-pressed="false">Black squares</button><button id="slv" aria-pressed="false">Solve it</button><button class="alt" id="pr">Print</button></div></section>
+<section class="r"><div class="stat" id="st"></div><div id="sl"><h2 id="slt">Words that fit here</h2><div class="sug" id="sg"></div></div><div class="cl"><div><h2>Across</h2><div id="A"></div></div><div><h2>Down</h2><div id="D"></div></div></div></section></main>
+<script src="kit.js"></script>
+<script src="words.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
